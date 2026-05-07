@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    
+    <FleckDef ParentName="FleckBase_Thrown">
+        <defName>NuzzleFlash</defName>
+        <altitudeLayer>MoteOverhead</altitudeLayer>
+        <solidTime>2</solidTime>
+        <fadeInTime>1</fadeInTime>
+        <fadeOutTime>2.5</fadeOutTime>
+        <graphicData>
+            <texPath>NuzzleFlash/NuzzleFlash</texPath>
+            <shaderType>MoteGlow</shaderType>
+        </graphicData>
+    </FleckDef>
+    
+</Defs>
